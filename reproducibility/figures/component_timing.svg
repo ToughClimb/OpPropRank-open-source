@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470">
+<rect x="0.00" y="0.00" width="760.00" height="470.00" rx="0.00" fill="#FFFFFF" stroke="none" stroke-width="1" opacity="1"/>
+<line x1="92.00" y1="319.16" x2="700.00" y2="319.16" stroke="#E6E6E6" stroke-width="1"/>
+<text x="82.00" y="325.16" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">0.05</text>
+<line x1="92.00" y1="285.47" x2="700.00" y2="285.47" stroke="#E6E6E6" stroke-width="1"/>
+<text x="82.00" y="291.47" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">0.1</text>
+<line x1="92.00" y1="207.26" x2="700.00" y2="207.26" stroke="#E6E6E6" stroke-width="1"/>
+<text x="82.00" y="213.26" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">0.5</text>
+<line x1="92.00" y1="173.58" x2="700.00" y2="173.58" stroke="#E6E6E6" stroke-width="1"/>
+<text x="82.00" y="179.58" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">1</text>
+<line x1="92.00" y1="95.37" x2="700.00" y2="95.37" stroke="#E6E6E6" stroke-width="1"/>
+<text x="82.00" y="101.37" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">5</text>
+<line x1="92.00" y1="28.00" x2="700.00" y2="28.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="82.00" y="34.00" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">20</text>
+<text x="92.00" y="355.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">2</text>
+<text x="396.00" y="355.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">4</text>
+<text x="700.00" y="355.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">8</text>
+<line x1="92.00" y1="28.00" x2="92.00" y2="330.00" stroke="#222222" stroke-width="1.3"/>
+<line x1="92.00" y1="330.00" x2="700.00" y2="330.00" stroke="#222222" stroke-width="1.3"/>
+<text x="38.00" y="179.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222" transform="rotate(-90 38 179)">Wall time (s, log scale)</text>
+<text x="396.00" y="383.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">Candidates in library</text>
+<polyline points="92.00,187.53 396.00,188.25 700.00,187.37" fill="none" stroke="#0072B2" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="92.00" y1="132.92" x2="92.00" y2="187.53" stroke="#0072B2" stroke-width="1.5"/>
+<line x1="87.00" y1="132.92" x2="97.00" y2="132.92" stroke="#0072B2" stroke-width="1.5"/>
+<circle cx="92.00" cy="187.53" r="5.20" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="396.00" y1="131.95" x2="396.00" y2="188.25" stroke="#0072B2" stroke-width="1.5"/>
+<line x1="391.00" y1="131.95" x2="401.00" y2="131.95" stroke="#0072B2" stroke-width="1.5"/>
+<circle cx="396.00" cy="188.25" r="5.20" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="700.00" y1="133.11" x2="700.00" y2="187.37" stroke="#0072B2" stroke-width="1.5"/>
+<line x1="695.00" y1="133.11" x2="705.00" y2="133.11" stroke="#0072B2" stroke-width="1.5"/>
+<circle cx="700.00" cy="187.37" r="5.20" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<polyline points="92.00,153.29 396.00,120.16 700.00,86.02" fill="none" stroke="#7A5195" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="92.00" y1="99.31" x2="92.00" y2="153.29" stroke="#7A5195" stroke-width="1.5"/>
+<line x1="87.00" y1="99.31" x2="97.00" y2="99.31" stroke="#7A5195" stroke-width="1.5"/>
+<circle cx="92.00" cy="153.29" r="5.20" fill="#7A5195" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="396.00" y1="66.92" x2="396.00" y2="120.16" stroke="#7A5195" stroke-width="1.5"/>
+<line x1="391.00" y1="66.92" x2="401.00" y2="66.92" stroke="#7A5195" stroke-width="1.5"/>
+<circle cx="396.00" cy="120.16" r="5.20" fill="#7A5195" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="700.00" y1="46.60" x2="700.00" y2="86.02" stroke="#7A5195" stroke-width="1.5"/>
+<line x1="695.00" y1="46.60" x2="705.00" y2="46.60" stroke="#7A5195" stroke-width="1.5"/>
+<circle cx="700.00" cy="86.02" r="5.20" fill="#7A5195" stroke="#FFFFFF" stroke-width="1.5"/>
+<polyline points="92.00,314.41 396.00,314.27 700.00,314.72" fill="none" stroke="#0072B2" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,4"/>
+<line x1="92.00" y1="309.84" x2="92.00" y2="314.41" stroke="#0072B2" stroke-width="1.5"/>
+<line x1="87.00" y1="309.84" x2="97.00" y2="309.84" stroke="#0072B2" stroke-width="1.5"/>
+<rect x="87.20" y="309.61" width="9.60" height="9.60" rx="0.00" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2" opacity="1"/>
+<line x1="396.00" y1="309.73" x2="396.00" y2="314.27" stroke="#0072B2" stroke-width="1.5"/>
+<line x1="391.00" y1="309.73" x2="401.00" y2="309.73" stroke="#0072B2" stroke-width="1.5"/>
+<rect x="391.20" y="309.47" width="9.60" height="9.60" rx="0.00" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2" opacity="1"/>
+<line x1="700.00" y1="310.04" x2="700.00" y2="314.72" stroke="#0072B2" stroke-width="1.5"/>
+<line x1="695.00" y1="310.04" x2="705.00" y2="310.04" stroke="#0072B2" stroke-width="1.5"/>
+<rect x="695.20" y="309.92" width="9.60" height="9.60" rx="0.00" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2" opacity="1"/>
+<polyline points="92.00,280.00 396.00,246.59 700.00,212.80" fill="none" stroke="#7A5195" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,4"/>
+<line x1="92.00" y1="277.74" x2="92.00" y2="280.00" stroke="#7A5195" stroke-width="1.5"/>
+<line x1="87.00" y1="277.74" x2="97.00" y2="277.74" stroke="#7A5195" stroke-width="1.5"/>
+<rect x="87.20" y="275.20" width="9.60" height="9.60" rx="0.00" fill="#7A5195" stroke="#FFFFFF" stroke-width="1.2" opacity="1"/>
+<line x1="396.00" y1="244.93" x2="396.00" y2="246.59" stroke="#7A5195" stroke-width="1.5"/>
+<line x1="391.00" y1="244.93" x2="401.00" y2="244.93" stroke="#7A5195" stroke-width="1.5"/>
+<rect x="391.20" y="241.79" width="9.60" height="9.60" rx="0.00" fill="#7A5195" stroke="#FFFFFF" stroke-width="1.2" opacity="1"/>
+<line x1="700.00" y1="211.14" x2="700.00" y2="212.80" stroke="#7A5195" stroke-width="1.5"/>
+<line x1="695.00" y1="211.14" x2="705.00" y2="211.14" stroke="#7A5195" stroke-width="1.5"/>
+<rect x="695.20" y="208.00" width="9.60" height="9.60" rx="0.00" fill="#7A5195" stroke="#FFFFFF" stroke-width="1.2" opacity="1"/>
+<line x1="105.00" y1="406.00" x2="137.00" y2="406.00" stroke="#0072B2" stroke-width="2.7"/>
+<text x="148.00" y="412.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="normal" fill="#222222">one shared solve</text>
+<line x1="390.00" y1="406.00" x2="422.00" y2="406.00" stroke="#7A5195" stroke-width="2.7"/>
+<text x="433.00" y="412.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="normal" fill="#222222">one solve per candidate</text>
+<circle cx="218.00" cy="447.00" r="5.00" fill="#777777" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="233.00" y="453.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="normal" fill="#222222">Burgers</text>
+<rect x="397.30" y="442.30" width="9.40" height="9.40" rx="0.00" fill="#777777" stroke="#FFFFFF" stroke-width="1.2" opacity="1"/>
+<text x="417.00" y="453.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="normal" fill="#222222">reaction–diffusion</text>
+</svg>

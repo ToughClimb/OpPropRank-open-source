@@ -1,0 +1,95 @@
+{
+  "schema": "r097-pdebench-external-feasibility-v1",
+  "status": "DEVELOPMENT_ONLY",
+  "evidence_class": "development_only_truth_visible_external_model_feasibility",
+  "scientific_scope": "same-architecture public PDEBench U-Net ranking feasibility",
+  "candidate_policy": {
+    "same_architecture_only": true,
+    "architecture": "UNet2d",
+    "training_variants": [
+      "one_step",
+      "autoregressive",
+      "pushforward_20"
+    ],
+    "excluded_public_models": {
+      "FNO": "single cross-architecture model",
+      "PINN": "instance-specific seed-0000 model, not a new-input operator"
+    }
+  },
+  "assets": {
+    "root": "external/pdebench",
+    "official_source_root": "external/PDEBench",
+    "official_source_commit": "4ff3e3a4aa1561721b5571fa3a048a0a463e0568",
+    "development_sample": {
+      "path": "external/pdebench/data/development_sample_0900.h5",
+      "sha256": "c90c0c49bb4412f9d625e3fcc8afe7c5b7e91ede45c8848000b97501f3bf8a16",
+      "sample_id": "0900",
+      "official_split": "held_out_test_0900_to_0999",
+      "confirmatory_exclusion": true
+    },
+    "models": [
+      {
+        "candidate_id": "unet_1_step",
+        "filename": "2D_diff-react_NA_NA_Unet-1-step.pt",
+        "sha256": "219bdc9d86bfdbf0d7074f1d8d0b708c1b8770afec73d8ca93b0accc9d5605fc"
+      },
+      {
+        "candidate_id": "unet_ar",
+        "filename": "2D_diff-react_NA_NA_Unet-AR.pt",
+        "sha256": "df9e9b177c8dfc6e5478e6adc30e71c5a5261f84721184bec05969e7dba41f3e"
+      },
+      {
+        "candidate_id": "unet_pf20",
+        "filename": "2D_diff-react_NA_NA_Unet-PF-20.pt",
+        "sha256": "a341fa003ce0afbe5a9d8e2eb0c6fed29335f9dd247e317d9c75cbfeffd3420f"
+      }
+    ]
+  },
+  "model_contract": {
+    "initial_history_steps": 10,
+    "input_fields": 2,
+    "model_input_channels": 20,
+    "output_fields": 2,
+    "autoregressive_total_steps": 101,
+    "audit_start_index": 9,
+    "dtype": "float32",
+    "no_finetuning": true
+  },
+  "physics_contract": {
+    "equations": [
+      "u_t = u - u^3 - k - v + D_u Laplacian(u)",
+      "v_t = u - v + D_v Laplacian(v)"
+    ],
+    "diffusion_u": 0.001,
+    "diffusion_v": 0.005,
+    "reaction_offset": 0.005,
+    "spatial_discretization": "cell_centered_finite_volume_neumann_matching_PDEBench_generator",
+    "time_constraint": "trapezoidal_map_from_last_observed_history_frame",
+    "complete_constraint": "known_initial_state_plus_all_future_step_defects",
+    "common_state": "full_trajectory_geometric_medoid",
+    "task": "terminal_two_field_state",
+    "task_metric": "cell_area_weighted_physical_L2_over_both_fields",
+    "raw_baseline": "complete_trapezoidal_defect_energy"
+  },
+  "linear_solver": {
+    "method": "GMRES_with_exact_state_dependent_block_diagonal_sparse_LU",
+    "relative_tolerance": 1e-10,
+    "absolute_tolerance": 1e-12,
+    "maximum_iterations": 100,
+    "failure_policy": "fail_without_candidate_drop_or_solver_substitution"
+  },
+  "compute": {
+    "environment_hash": "c9101499",
+    "python": "python",
+    "device": "cuda:0",
+    "gpu_uuid": "set-by-reproducer",
+    "deterministic_seed": 97002001,
+    "thread_variables": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  },
+  "output_root": "artifacts/pdebench/feasibility_sample_0900"
+}

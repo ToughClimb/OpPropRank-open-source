@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "opproprank"
+version = "0.1.0"
+description = "Physics-based decision auditing for finite scientific-surrogate libraries"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+  "numpy>=2.0",
+  "pyamg==5.3.0",
+  "scipy>=1.14",
+  "pyyaml>=6.0",
+  "psutil>=6.0",
+  "torch==2.10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+pdebench = [
+  "h5py>=3.12",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/opproprank"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }

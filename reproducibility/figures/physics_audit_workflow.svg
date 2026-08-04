@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 590" width="1320" height="590" font-family="DejaVu Sans,Arial,sans-serif">
+  <rect width="1320" height="590" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-default" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+    <marker id="arrow-c0" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#E7F4FA"/>
+    </marker>
+    <marker id="arrow-c1" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#DDF2EA"/>
+    </marker>
+    <marker id="arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#FFF1E6"/>
+    </marker>
+    <marker id="arrow-c3" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#F0E8F6"/>
+    </marker>
+  </defs>
+  <path d="M 205.0,165.0 L 225.0,165.0" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 415.0,165.0 L 435.0,165.0" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 635.0,165.0 L 655.0,165.0" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 875.0,165.0 L 920.0,165.0" stroke="#0072B2" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 920.0,208.4 Q 659.7,247.9 415.0,345.3" stroke="#7A5195" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="654.2" y="244.3" width="18.8" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="663.6" y="256.3" font-size="18" fill="#777777" text-anchor="middle">q</text>
+  <path d="M 962.4,228.0 Q 849.3,254.6 764.5,334.0" stroke="#009E73" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="820.0" y="249.8" width="72.8" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="856.4" y="261.8" font-size="18" fill="#777777" text-anchor="middle">scores</text>
+  <path d="M 1074.4,228.0 Q 1040.1,274.8 1065.6,327.0" stroke="#D55E00" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="943.1" y="258.2" width="224.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="1055.1" y="270.2" font-size="18" fill="#777777" text-anchor="middle">scores over B inputs</text>
+  <rect x="40.0" y="16.0" width="1240.0" height="48.0" fill="#F7F7F7" stroke="#C5C5C5" stroke-width="2" rx="8"/>
+  <text x="660.0" y="46.3" font-size="18" fill="#555555" text-anchor="middle" font-weight="bold">AUDIT PHASE  ·  numerical references withheld</text>
+  <rect x="15.0" y="117.0" width="190.0" height="96.0" fill="#F2F2F2" stroke="#777777" stroke-width="2" rx="8"/>
+  <text x="110.0" y="150.0" font-size="20" fill="#333333" text-anchor="middle" font-weight="bold">Frozen model</text>
+  <text x="110.0" y="172.0" font-size="20" fill="#333333" text-anchor="middle" font-weight="bold">library</text>
+  <text x="110.0" y="194.0" font-size="17" fill="#888888" text-anchor="middle">predictions y₁,…,yₙ</text>
+  <rect x="225.0" y="117.0" width="190.0" height="96.0" fill="#E7F4FA" stroke="#0072B2" stroke-width="2" rx="8"/>
+  <text x="320.0" y="161.0" font-size="20" fill="#333333" text-anchor="middle" font-weight="bold">Common state w</text>
+  <text x="320.0" y="183.0" font-size="17" fill="#888888" text-anchor="middle">candidate-derived</text>
+  <rect x="435.0" y="114.0" width="200.0" height="102.0" fill="#E7F4FA" stroke="#0072B2" stroke-width="2" rx="8"/>
+  <text x="535.0" y="151.3" font-size="18" fill="#333333" text-anchor="middle" font-weight="bold">Complete defect</text>
+  <text x="535.0" y="171.3" font-size="18" fill="#333333" text-anchor="middle" font-weight="bold">initial · boundary</text>
+  <text x="535.0" y="191.3" font-size="18" fill="#333333" text-anchor="middle" font-weight="bold">interior</text>
+  <rect x="655.0" y="111.0" width="220.0" height="108.0" fill="#D8EEF8" stroke="#0072B2" stroke-width="2" rx="8"/>
+  <text x="765.0" y="139.0" font-size="20" fill="#333333" text-anchor="middle" font-weight="bold">ONE shared</text>
+  <text x="765.0" y="161.0" font-size="20" fill="#333333" text-anchor="middle" font-weight="bold">linearized solve</text>
+  <text x="765.0" y="183.0" font-size="20" fill="#333333" text-anchor="middle" font-weight="bold">per audited input</text>
+  <text x="765.0" y="205.0" font-size="17" fill="#888888" text-anchor="middle">independent of N</text>
+  <rect x="920.0" y="102.0" width="320.0" height="126.0" fill="#DDF2EA" stroke="#009E73" stroke-width="2" rx="8"/>
+  <text x="1080.0" y="140.2" font-size="19" fill="#333333" text-anchor="middle" font-weight="bold">Task estimate q</text>
+  <text x="1080.0" y="161.2" font-size="19" fill="#333333" text-anchor="middle" font-weight="bold">Candidate scores</text>
+  <text x="1080.0" y="182.2" font-size="19" fill="#333333" text-anchor="middle" font-weight="bold">Sᵢ = ‖q − yᵢ‖²</text>
+  <text x="1080.0" y="203.2" font-size="16" fill="#888888" text-anchor="middle">fixed task metric</text>
+  <rect x="85.0" y="334.0" width="330.0" height="112.0" fill="#F0E8F6" stroke="#7A5195" stroke-width="2" rx="8"/>
+  <text x="250.0" y="386.1" font-size="19" fill="#333333" text-anchor="middle" font-weight="bold">1   Direct task estimate</text>
+  <text x="250.0" y="407.1" font-size="16" fill="#888888" text-anchor="middle">use q when it is the product</text>
+  <rect x="495.0" y="334.0" width="330.0" height="112.0" fill="#DDF2EA" stroke="#009E73" stroke-width="2" rx="8"/>
+  <text x="660.0" y="386.0" font-size="20" fill="#333333" text-anchor="middle" font-weight="bold">2   Per-input routing</text>
+  <text x="660.0" y="408.0" font-size="17" fill="#888888" text-anchor="middle">select per input · repeat per query</text>
+  <rect x="850.0" y="327.0" width="420.0" height="126.0" fill="#FFF1E6" stroke="#D55E00" stroke-width="2" rx="8"/>
+  <text x="1060.0" y="376.9" font-size="17" fill="#333333" text-anchor="middle" font-weight="bold">3   Audit once, deploy repeatedly</text>
+  <text x="1060.0" y="395.9" font-size="17" fill="#333333" text-anchor="middle" font-weight="bold">aggregate B inputs → freeze checkpoint</text>
+  <text x="1060.0" y="414.9" font-size="17" fill="#333333" text-anchor="middle" font-weight="bold">serve richer outputs · no further solves</text>
+  <rect x="40.0" y="534.0" width="1240.0" height="42.0" fill="#F7F7F7" stroke="#C5C5C5" stroke-width="2" rx="8"/>
+  <text x="660.0" y="561.0" font-size="17" fill="#555555" text-anchor="middle" font-weight="bold">EVALUATION ONLY  ·  reveal references after every decision is frozen</text>
+</svg>

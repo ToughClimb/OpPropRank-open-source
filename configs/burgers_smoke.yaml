@@ -1,0 +1,33 @@
+seed: 17
+
+space:
+  num_points: 48
+  physical_length: 6.283185307179586
+
+physical_time:
+  start: 0.0
+  final: 0.2
+  num_steps: 20
+
+pde:
+  viscosity: 0.05
+  initial_mode_1_amplitude: 0.45
+  initial_mode_2_amplitude: 0.15
+
+truth_solver:
+  max_internal_physical_step: 0.008
+  refinement_factor: 2.0
+  cfl_safety: 0.25
+
+candidate:
+  perturbation_amplitude: 0.015
+
+linear_solver:
+  relative_tolerance: 1.0e-12
+  maximum_iterations: 200
+
+jvp_check:
+  finite_difference_step: 1.0e-4
+
+profiling:
+  rss_sample_interval_seconds: 0.0005

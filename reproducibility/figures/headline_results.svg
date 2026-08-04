@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="535" viewBox="0 0 1180 535">
+<rect x="0.00" y="0.00" width="1180.00" height="535.00" rx="0.00" fill="#FFFFFF" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="318.00" y="12.00" width="22.00" height="15.00" rx="0.00" fill="#0072B2" stroke="none" stroke-width="1" opacity="1"/>
+<text x="350.00" y="27.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">Propagated physics</text>
+<rect x="540.00" y="12.00" width="22.00" height="15.00" rx="0.00" fill="#D55E00" stroke="none" stroke-width="1" opacity="1"/>
+<text x="572.00" y="27.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">Raw residual</text>
+<polygon points="735.00,14.00 741.00,20.00 735.00,26.00 729.00,20.00" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<text x="750.00" y="27.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#777777">Prospective all-pair three-way</text>
+<text x="32.00" y="61.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="23" font-weight="bold" fill="#222222">(a)</text>
+<text x="305.00" y="60.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="19.5" font-weight="bold" fill="#222222">Pairwise ranking</text>
+<line x1="75.00" y1="393.00" x2="535.00" y2="393.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="63.00" y="399.00" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">0</text>
+<line x1="75.00" y1="316.75" x2="535.00" y2="316.75" stroke="#E6E6E6" stroke-width="1"/>
+<text x="63.00" y="322.75" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">25</text>
+<line x1="75.00" y1="240.50" x2="535.00" y2="240.50" stroke="#E6E6E6" stroke-width="1"/>
+<text x="63.00" y="246.50" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">50</text>
+<line x1="75.00" y1="164.25" x2="535.00" y2="164.25" stroke="#E6E6E6" stroke-width="1"/>
+<text x="63.00" y="170.25" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">75</text>
+<line x1="75.00" y1="88.00" x2="535.00" y2="88.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="63.00" y="94.00" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">100</text>
+<line x1="75.00" y1="88.00" x2="75.00" y2="393.00" stroke="#222222" stroke-width="1.4"/>
+<line x1="75.00" y1="393.00" x2="535.00" y2="393.00" stroke="#222222" stroke-width="1.4"/>
+<text x="21.00" y="240.50" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="18" font-weight="normal" fill="#222222" transform="rotate(-90 21 240.5)">Accuracy (%)</text>
+<line x1="117.50" y1="89.07" x2="117.50" y2="89.42" stroke="#0072B2" stroke-width="2"/>
+<line x1="111.50" y1="89.07" x2="123.50" y2="89.07" stroke="#0072B2" stroke-width="2"/>
+<line x1="111.50" y1="89.42" x2="123.50" y2="89.42" stroke="#0072B2" stroke-width="2"/>
+<circle cx="117.50" cy="89.24" r="7.00" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="117.50" y="111.24" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#0072B2">99.6</text>
+<line x1="147.50" y1="184.16" x2="147.50" y2="188.07" stroke="#D55E00" stroke-width="2"/>
+<line x1="141.50" y1="184.16" x2="153.50" y2="184.16" stroke="#D55E00" stroke-width="2"/>
+<line x1="141.50" y1="188.07" x2="153.50" y2="188.07" stroke="#D55E00" stroke-width="2"/>
+<circle cx="147.50" cy="186.11" r="7.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="147.50" y="174.11" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#D55E00">67.8</text>
+<text x="132.50" y="422.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#222222">Two-PDE</text>
+<text x="132.50" y="446.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="14.5" font-weight="normal" fill="#777777">non-tie pairs</text>
+<line x1="232.50" y1="88.65" x2="232.50" y2="89.16" stroke="#0072B2" stroke-width="2"/>
+<line x1="226.50" y1="88.65" x2="238.50" y2="88.65" stroke="#0072B2" stroke-width="2"/>
+<line x1="226.50" y1="89.16" x2="238.50" y2="89.16" stroke="#0072B2" stroke-width="2"/>
+<circle cx="232.50" cy="88.90" r="7.00" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="232.50" y="110.90" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#0072B2">99.7</text>
+<line x1="262.50" y1="175.57" x2="262.50" y2="180.76" stroke="#D55E00" stroke-width="2"/>
+<line x1="256.50" y1="175.57" x2="268.50" y2="175.57" stroke="#D55E00" stroke-width="2"/>
+<line x1="256.50" y1="180.76" x2="268.50" y2="180.76" stroke="#D55E00" stroke-width="2"/>
+<circle cx="262.50" cy="178.17" r="7.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="262.50" y="166.17" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#D55E00">70.4</text>
+<text x="247.50" y="422.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#222222">Fresh libs.</text>
+<text x="247.50" y="446.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="14.5" font-weight="normal" fill="#777777">strict pairs</text>
+<line x1="347.50" y1="91.86" x2="347.50" y2="93.49" stroke="#0072B2" stroke-width="2"/>
+<line x1="341.50" y1="91.86" x2="353.50" y2="91.86" stroke="#0072B2" stroke-width="2"/>
+<line x1="341.50" y1="93.49" x2="353.50" y2="93.49" stroke="#0072B2" stroke-width="2"/>
+<circle cx="347.50" cy="92.64" r="7.00" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="347.50" y="114.64" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#0072B2">98.5</text>
+<line x1="377.50" y1="231.65" x2="377.50" y2="238.48" stroke="#D55E00" stroke-width="2"/>
+<line x1="371.50" y1="231.65" x2="383.50" y2="231.65" stroke="#D55E00" stroke-width="2"/>
+<line x1="371.50" y1="238.48" x2="383.50" y2="238.48" stroke="#D55E00" stroke-width="2"/>
+<circle cx="377.50" cy="235.07" r="7.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="377.50" y="223.07" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#D55E00">51.8</text>
+<text x="362.50" y="422.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#222222">Sine–Gordon</text>
+<text x="362.50" y="446.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="14.5" font-weight="normal" fill="#777777">strict; unresolved</text>
+<text x="362.50" y="465.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="14.5" font-weight="normal" fill="#777777">= error</text>
+<line x1="462.50" y1="88.00" x2="462.50" y2="88.00" stroke="#0072B2" stroke-width="2"/>
+<line x1="456.50" y1="88.00" x2="468.50" y2="88.00" stroke="#0072B2" stroke-width="2"/>
+<line x1="456.50" y1="88.00" x2="468.50" y2="88.00" stroke="#0072B2" stroke-width="2"/>
+<circle cx="462.50" cy="88.00" r="7.00" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="462.50" y="110.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#0072B2">100.0</text>
+<line x1="492.50" y1="393.00" x2="492.50" y2="393.00" stroke="#D55E00" stroke-width="2"/>
+<line x1="486.50" y1="393.00" x2="498.50" y2="393.00" stroke="#D55E00" stroke-width="2"/>
+<line x1="486.50" y1="393.00" x2="498.50" y2="393.00" stroke="#D55E00" stroke-width="2"/>
+<circle cx="492.50" cy="393.00" r="7.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="492.50" y="381.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#D55E00">0.0</text>
+<text x="477.50" y="422.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#222222">PDEBench</text>
+<text x="477.50" y="446.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="14.5" font-weight="normal" fill="#777777">strict pairs</text>
+<text x="477.50" y="465.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="14.5" font-weight="normal" fill="#777777">fixed library</text>
+<polygon points="117.50,107.51 124.00,114.01 117.50,120.51 111.00,114.01" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<text x="129.50" y="135.01" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="normal" fill="#777777">all-pair 91.5</text>
+<text x="607.00" y="61.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="23" font-weight="bold" fill="#222222">(b)</text>
+<text x="880.00" y="60.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="19.5" font-weight="bold" fill="#222222">Exact best checkpoint</text>
+<line x1="650.00" y1="393.00" x2="1110.00" y2="393.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="638.00" y="399.00" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">0</text>
+<line x1="650.00" y1="316.75" x2="1110.00" y2="316.75" stroke="#E6E6E6" stroke-width="1"/>
+<text x="638.00" y="322.75" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">25</text>
+<line x1="650.00" y1="240.50" x2="1110.00" y2="240.50" stroke="#E6E6E6" stroke-width="1"/>
+<text x="638.00" y="246.50" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">50</text>
+<line x1="650.00" y1="164.25" x2="1110.00" y2="164.25" stroke="#E6E6E6" stroke-width="1"/>
+<text x="638.00" y="170.25" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">75</text>
+<line x1="650.00" y1="88.00" x2="1110.00" y2="88.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="638.00" y="94.00" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">100</text>
+<line x1="650.00" y1="88.00" x2="650.00" y2="393.00" stroke="#222222" stroke-width="1.4"/>
+<line x1="650.00" y1="393.00" x2="1110.00" y2="393.00" stroke="#222222" stroke-width="1.4"/>
+<text x="596.00" y="240.50" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="18" font-weight="normal" fill="#222222" transform="rotate(-90 596 240.5)">Accuracy (%)</text>
+<line x1="692.50" y1="90.07" x2="692.50" y2="92.77" stroke="#0072B2" stroke-width="2"/>
+<line x1="686.50" y1="90.07" x2="698.50" y2="90.07" stroke="#0072B2" stroke-width="2"/>
+<line x1="686.50" y1="92.77" x2="698.50" y2="92.77" stroke="#0072B2" stroke-width="2"/>
+<circle cx="692.50" cy="91.34" r="7.00" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="692.50" y="113.34" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#0072B2">98.9</text>
+<line x1="722.50" y1="278.47" x2="722.50" y2="288.95" stroke="#D55E00" stroke-width="2"/>
+<line x1="716.50" y1="278.47" x2="728.50" y2="278.47" stroke="#D55E00" stroke-width="2"/>
+<line x1="716.50" y1="288.95" x2="728.50" y2="288.95" stroke="#D55E00" stroke-width="2"/>
+<circle cx="722.50" cy="283.71" r="7.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="722.50" y="271.71" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#D55E00">35.8</text>
+<text x="707.50" y="422.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#222222">Two-PDE</text>
+<line x1="807.50" y1="89.59" x2="807.50" y2="93.08" stroke="#0072B2" stroke-width="2"/>
+<line x1="801.50" y1="89.59" x2="813.50" y2="89.59" stroke="#0072B2" stroke-width="2"/>
+<line x1="801.50" y1="93.08" x2="813.50" y2="93.08" stroke="#0072B2" stroke-width="2"/>
+<circle cx="807.50" cy="91.19" r="7.00" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="807.50" y="113.19" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#0072B2">99.0</text>
+<line x1="837.50" y1="246.53" x2="837.50" y2="274.34" stroke="#D55E00" stroke-width="2"/>
+<line x1="831.50" y1="246.53" x2="843.50" y2="246.53" stroke="#D55E00" stroke-width="2"/>
+<line x1="831.50" y1="274.34" x2="843.50" y2="274.34" stroke="#D55E00" stroke-width="2"/>
+<circle cx="837.50" cy="260.38" r="7.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="837.50" y="248.38" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#D55E00">43.5</text>
+<text x="822.50" y="422.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#222222">Fresh libs.</text>
+<line x1="922.50" y1="98.48" x2="922.50" y2="104.84" stroke="#0072B2" stroke-width="2"/>
+<line x1="916.50" y1="98.48" x2="928.50" y2="98.48" stroke="#0072B2" stroke-width="2"/>
+<line x1="916.50" y1="104.84" x2="928.50" y2="104.84" stroke="#0072B2" stroke-width="2"/>
+<circle cx="922.50" cy="101.50" r="7.00" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="922.50" y="123.50" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#0072B2">95.6</text>
+<line x1="952.50" y1="348.20" x2="952.50" y2="358.05" stroke="#D55E00" stroke-width="2"/>
+<line x1="946.50" y1="348.20" x2="958.50" y2="348.20" stroke="#D55E00" stroke-width="2"/>
+<line x1="946.50" y1="358.05" x2="958.50" y2="358.05" stroke="#D55E00" stroke-width="2"/>
+<circle cx="952.50" cy="353.29" r="7.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="952.50" y="341.29" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#D55E00">13.0</text>
+<text x="937.50" y="422.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#222222">Sine–Gordon</text>
+<line x1="1037.50" y1="88.00" x2="1037.50" y2="88.00" stroke="#0072B2" stroke-width="2"/>
+<line x1="1031.50" y1="88.00" x2="1043.50" y2="88.00" stroke="#0072B2" stroke-width="2"/>
+<line x1="1031.50" y1="88.00" x2="1043.50" y2="88.00" stroke="#0072B2" stroke-width="2"/>
+<circle cx="1037.50" cy="88.00" r="7.00" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1037.50" y="110.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#0072B2">100.0</text>
+<line x1="1067.50" y1="393.00" x2="1067.50" y2="393.00" stroke="#D55E00" stroke-width="2"/>
+<line x1="1061.50" y1="393.00" x2="1073.50" y2="393.00" stroke="#D55E00" stroke-width="2"/>
+<line x1="1061.50" y1="393.00" x2="1073.50" y2="393.00" stroke="#D55E00" stroke-width="2"/>
+<circle cx="1067.50" cy="393.00" r="7.00" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1067.50" y="381.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="bold" fill="#D55E00">0.0</text>
+<text x="1052.50" y="422.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#222222">PDEBench</text>
+<text x="590.00" y="525.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="18" font-weight="normal" fill="#222222">Frozen evidence population</text>
+</svg>

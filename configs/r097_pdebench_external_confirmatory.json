@@ -1,0 +1,136 @@
+{
+  "schema": "r097-pdebench-external-confirmatory-v1",
+  "status": "CONFIRMATORY_PRETRUTH_FROZEN",
+  "evidence_class": "confirmatory_external_public_model_library",
+  "scientific_scope": "same-architecture public PDEBench U-Net ranking on untouched official test inputs",
+  "development_exclusion": {
+    "sample_id": "0900",
+    "reason": "used once for truth-visible adapter feasibility and excluded before this protocol"
+  },
+  "population": {
+    "official_split": "held_out_test_0900_to_0999",
+    "included_first_id": "0901",
+    "included_last_id": "0999",
+    "sample_count": 99,
+    "selection_rule": "all official held-out test samples except the single development sample 0900"
+  },
+  "candidate_policy": {
+    "same_architecture_only": true,
+    "architecture": "UNet2d",
+    "training_variants": [
+      "one_step",
+      "autoregressive",
+      "pushforward_20"
+    ],
+    "no_finetuning": true,
+    "excluded_public_models": {
+      "FNO": "only one public FNO checkpoint is available, so including it would confound architecture and training variant",
+      "PINN": "the public PINN checkpoint is tied to one simulated instance and is not a new-input operator"
+    }
+  },
+  "assets": {
+    "root": "external/pdebench",
+    "official_source_root": "external/PDEBench",
+    "official_source_commit": "4ff3e3a4aa1561721b5571fa3a048a0a463e0568",
+    "truth_blind_inputs": {
+      "path": "external/pdebench/data/confirmatory_inputs_0901_0999.h5",
+      "sha256": "6708fc3171eaf3e332545e05719e1f7178909ab18b533395fc4c34072f9f61b4",
+      "size_bytes": 129852912,
+      "future_truth_states_included": false
+    },
+    "sealed_terminal_truth": {
+      "path": "external/pdebench/data/sealed_terminal_truth_0901_0999.h5",
+      "sha256": "a16f3014d78f4f72a1817403ecdaf9224e2f63152bbc1489293d960cff2e680e",
+      "size_bytes": 12995560,
+      "permitted_use": "only after a complete pretruth bundle has been frozen"
+    },
+    "models": [
+      {
+        "candidate_id": "unet_1_step",
+        "filename": "2D_diff-react_NA_NA_Unet-1-step.pt",
+        "sha256": "219bdc9d86bfdbf0d7074f1d8d0b708c1b8770afec73d8ca93b0accc9d5605fc"
+      },
+      {
+        "candidate_id": "unet_ar",
+        "filename": "2D_diff-react_NA_NA_Unet-AR.pt",
+        "sha256": "df9e9b177c8dfc6e5478e6adc30e71c5a5261f84721184bec05969e7dba41f3e"
+      },
+      {
+        "candidate_id": "unet_pf20",
+        "filename": "2D_diff-react_NA_NA_Unet-PF-20.pt",
+        "sha256": "a341fa003ce0afbe5a9d8e2eb0c6fed29335f9dd247e317d9c75cbfeffd3420f"
+      }
+    ]
+  },
+  "model_contract": {
+    "initial_history_steps": 10,
+    "model_input_channels": 20,
+    "output_fields": 2,
+    "autoregressive_total_steps": 101,
+    "audit_start_index": 9,
+    "dtype": "float32"
+  },
+  "physics_contract": {
+    "equations": [
+      "u_t = u - u^3 - k - v + D_u Laplacian(u)",
+      "v_t = u - v + D_v Laplacian(v)"
+    ],
+    "diffusion_u": 0.001,
+    "diffusion_v": 0.005,
+    "reaction_offset": 0.005,
+    "spatial_discretization": "cell_centered_finite_volume_neumann_matching_PDEBench_generator",
+    "time_constraint": "trapezoidal_map_from_last_observed_history_frame",
+    "complete_constraint": "known_initial_state_plus_all_future_step_defects",
+    "common_state": "full_trajectory_geometric_medoid",
+    "task": "terminal_two_field_state",
+    "task_metric": "cell_area_weighted_physical_squared_L2_over_both_fields",
+    "raw_baseline": "complete_trapezoidal_defect_energy",
+    "centrality_baseline": "terminal_distance_to_the_truth_free_full_trajectory_medoid"
+  },
+  "linear_solver": {
+    "method": "GMRES_with_exact_state_dependent_block_diagonal_sparse_LU",
+    "relative_tolerance": 1e-10,
+    "absolute_tolerance": 1e-12,
+    "maximum_iterations": 100,
+    "failure_policy": "fail_the_run_without_candidate_or_sample_drop_or_solver_substitution"
+  },
+  "evaluation": {
+    "primary_estimand": "strict_pairwise_ranking_accuracy_over_all_three_pairs_per_input",
+    "secondary_estimands": [
+      "exact_per_input_top1_accuracy",
+      "selected_candidate_terminal_regret",
+      "propagated_task_estimate_terminal_truth_loss"
+    ],
+    "tie_rule": "an exactly zero diagnostic or truth gap is counted as incorrect in strict pairwise accuracy",
+    "top1_tie_rule": "deterministic_numpy_argmin_in_the_frozen_candidate_order",
+    "primary_comparator": "raw_residual",
+    "secondary_comparator": "medoid_centrality",
+    "bootstrap": {
+      "unit": "input_sample",
+      "replicates": 10000,
+      "seed": 97090001,
+      "confidence": 0.95,
+      "interval": "two_sided_percentile_numpy_linear"
+    },
+    "gates": {
+      "minimum_propagated_pairwise_accuracy": 0.8,
+      "minimum_propagated_top1_accuracy": 0.8,
+      "propagated_minus_raw_pairwise_bootstrap_lower_must_exceed": 0.0,
+      "propagated_top1_must_not_be_below_raw": true
+    }
+  },
+  "compute": {
+    "environment_hash": "c9101499",
+    "python": "python",
+    "device": "cuda:0",
+    "gpu_uuid": "set-by-reproducer",
+    "deterministic_seed": 97002001,
+    "thread_variables": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  },
+  "output_root": "artifacts/pdebench/confirmatory_0901_0999"
+}

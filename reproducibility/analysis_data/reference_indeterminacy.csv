@@ -1,0 +1,7 @@
+population,pde,n_cases,n_pairs,pair_indeterminate,top1_indeterminate,pair_indeterminate_rate,top1_indeterminate_rate
+prospective_two_pde,burgers,960,26880,0,0,0.0,0.0
+prospective_two_pde,reaction_diffusion,960,26880,3,1,0.00011160714285714285,0.0010416666666666667
+prospective_two_pde,all,1920,53760,3,1,5.580357142857143e-05,0.0005208333333333333
+fresh_libraries,burgers,1920,53760,0,0,0.0,0.0
+fresh_libraries,reaction_diffusion,1920,53760,0,0,0.0,0.0
+fresh_libraries,all,3840,107520,0,0,0.0,0.0

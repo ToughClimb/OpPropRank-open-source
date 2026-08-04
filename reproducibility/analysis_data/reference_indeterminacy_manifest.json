@@ -1,0 +1,21 @@
+{
+  "criterion": "abs(fine_loss_j-fine_loss_i) <= abs(fine_loss_i-coarse_loss_i) + abs(fine_loss_j-coarse_loss_j); top1 applies the same rule to the fine-grid best and runner-up",
+  "evidence_class": "post_reveal_descriptive_numerical_qc",
+  "outputs": [
+    {
+      "path": "reference_indeterminacy.csv",
+      "sha256": "50c296a22dae02d39b1c43f11aaf50c66c4f89dc26c061375ede46bd2bcee177"
+    }
+  ],
+  "schema": "opproprank-reference-indeterminacy-analysis-v1",
+  "sources": [
+    {
+      "path": "${OPPROPRANK_RUN_ARTIFACTS}/fresh_validation/r081_truth_reveal_20260731T211554Z_3e62d0497f2b/candidate_truth_losses.csv",
+      "sha256": "69252b6c625d3f0da3c3a11c66660bb6f4473dd0819ac37838250ea0ff9e22c6"
+    },
+    {
+      "path": "${OPPROPRANK_RUN_ARTIFACTS}/r093/r093_reveal_20260802T054348Z_final/candidate_truth_losses.csv",
+      "sha256": "aa42082f5e447c13b20c150f8f7c21b3ec41b75937f43d878024964952979148"
+    }
+  ]
+}

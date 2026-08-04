@@ -1,0 +1,17 @@
+population,metric,convention,method,estimate,ci_low,ci_high,correct,total,estimator,note
+Prospective,pairwise,reference non-ties,Propagated physics,0.9959248220911137,0.9953549607815998,0.9964818873497181,49122,49323,registered pooled clustered estimate,all-pair three-way propagated=49176/53760
+Prospective,exact_top1,exact candidate ID,Propagated physics,0.9890625,0.984375,0.9932291666666667,1899,1920,registered pooled clustered estimate,common exact top-1 convention
+Prospective,pairwise,reference non-ties,Raw residual,0.6783245139184559,0.6718857029827195,0.6847274871583388,33457,49323,registered pooled clustered estimate,all-pair three-way propagated=49176/53760
+Prospective,exact_top1,exact candidate ID,Raw residual,0.35833333333333334,0.3411458333333333,0.37552083333333336,688,1920,registered pooled clustered estimate,common exact top-1 convention
+Fresh libraries,pairwise,strict,Propagated physics,0.9970632524181546,0.9961867559523809,0.9978701636904762,107205,107520,registered hierarchical clustered mean,correct/total is the direct recount
+Fresh libraries,exact_top1,exact candidate ID,Propagated physics,0.9895488020833334,0.9833333333333334,0.9947916666666666,3800,3840,registered hierarchical clustered mean,correct/total is the direct recount
+Fresh libraries,pairwise,strict,Raw residual,0.7043520628720238,0.6958793712797618,0.712890625,75733,107520,registered hierarchical clustered mean,correct/total is the direct recount
+Fresh libraries,exact_top1,exact candidate ID,Raw residual,0.43481632812499993,0.38906250000000003,0.4802148437499999,1671,3840,registered hierarchical clustered mean,correct/total is the direct recount
+Third PDE,pairwise,strict; unresolved=error,Propagated physics,0.9847842261904762,0.9820126488095238,0.9873325892857142,52942,53760,registered conservative clustered estimate,numerically unresolved outcomes retained as errors
+Third PDE,pairwise,strict; unresolved=error,Raw residual,0.5178013392857143,0.5066215587797619,0.5290178571428572,27837,53760,registered conservative clustered estimate,numerically unresolved outcomes retained as errors
+Third PDE,exact_top1,exact; unresolved=error,Propagated physics,0.9557291666666666,0.9447916666666667,0.965625,1835,1920,registered conservative clustered estimate,numerically unresolved outcomes retained as errors
+Third PDE,exact_top1,exact; unresolved=error,Raw residual,0.13020833333333334,0.11458333333333333,0.146875,250,1920,registered conservative clustered estimate,numerically unresolved outcomes retained as errors
+Public PDEBench,pairwise,strict; fixed library,Propagated physics,1.0,1.0,1.0,297,297,descriptive exact recount; no population interval,one public three-candidate same-architecture library
+Public PDEBench,pairwise,strict; fixed library,Raw residual,0.0,0.0,0.0,0,297,descriptive exact recount; no population interval,one public three-candidate same-architecture library
+Public PDEBench,exact_top1,exact; fixed library,Propagated physics,1.0,1.0,1.0,99,99,descriptive exact recount; no population interval,one public three-candidate same-architecture library
+Public PDEBench,exact_top1,exact; fixed library,Raw residual,0.0,0.0,0.0,0,99,descriptive exact recount; no population interval,one public three-candidate same-architecture library

@@ -1,0 +1,41 @@
+{
+  "outputs": [
+    {
+      "bytes": 861,
+      "path": "prospective_candidate_difficulty.csv",
+      "sha256": "93d97c65beb4dde83e41da7dc8e9f5719141b254e984418cb0d01ddc3e8c11e2"
+    },
+    {
+      "bytes": 962,
+      "path": "prospective_gap_alignment.csv",
+      "sha256": "8fbeea8a7c5e1e73087193c8ffa388cf564ecc955684642d09692b0d5f1af6a1"
+    },
+    {
+      "bytes": 2175,
+      "path": "prospective_margin_deciles.csv",
+      "sha256": "4ace63e59a502180b1fd243bfa5e62f9cb763cb0f897b58900e654e4b53f5e56"
+    },
+    {
+      "bytes": 1952,
+      "path": "prospective_mechanism_summary.md",
+      "sha256": "abcaaac4003b387f791af6d1052654c6248fec6af7683cd1b1c9dd80efeefbbd"
+    },
+    {
+      "bytes": 914,
+      "path": "prospective_metric_sensitivity.csv",
+      "sha256": "7529189e4f5d982ffbd6300f79924c67112af7540c0e6f9b2afed586fef7390e"
+    },
+    {
+      "bytes": 748,
+      "path": "prospective_normalized_regret.csv",
+      "sha256": "8da936d1499b971b451d16629a3ab8b9d2c84429c2c53d9ecdbe37beda4754ef"
+    }
+  ],
+  "schema": "opproprank-paper-mechanism-analysis-v2",
+  "source": {
+    "bytes": 35401452,
+    "path": "${OPPROPRANK_R081_PAIRWISE}",
+    "rows": 53760,
+    "sha256": "c084f912152bdd9989dee764c8761bafc06ab61e39427701a247500e1445d981"
+  }
+}

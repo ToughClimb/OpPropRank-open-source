@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 620" width="1400" height="620" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="1400" height="620" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-default" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+    <marker id="arrow-c0" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#E8F1FA"/>
+    </marker>
+    <marker id="arrow-c1" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#FFF3D9"/>
+    </marker>
+    <marker id="arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#E8F5EE"/>
+    </marker>
+    <marker id="arrow-c3" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#F3ECFA"/>
+    </marker>
+  </defs>
+  <rect x="1.0" y="224.0" width="288.0" height="152.0" fill="#F5F9FD" stroke="#B8CEE3" stroke-width="1" rx="8"/>
+  <text x="9.0" y="240.0" font-size="18" fill="#999999" font-weight="bold">Model library</text>
+  <rect x="276.0" y="326.0" width="1043.0" height="148.0" fill="#FFFCF3" stroke="#D8D6B8" stroke-width="1" rx="8"/>
+  <text x="284.0" y="342.0" font-size="18" fill="#999999" font-weight="bold">Shared physics computation</text>
+  <rect x="971.0" y="94.0" width="318.0" height="152.0" fill="#FAF7FC" stroke="#CDBBDB" stroke-width="1" rx="8"/>
+  <text x="979.0" y="110.0" font-size="18" fill="#999999" font-weight="bold">Deployment decision</text>
+  <path d="M 265.0,345.3 L 300.0,358.5" stroke="#D08C00" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 520.0,400.0 L 540.0,400.0" stroke="#D08C00" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 760.0,400.0 L 775.0,400.0" stroke="#D08C00" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 1025.0,400.0 L 1045.0,400.0" stroke="#2E8B57" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 1161.3,350.0 Q 1179.7,280.9 1139.0,222.0" stroke="#7A5195" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 265.0,284.2 Q 633.9,265.7 995.0,187.8" stroke="#7A5195" stroke-width="2" fill="none" marker-end="url(#arrow-default)" stroke-dasharray="8,4"/>
+  <rect x="25.0" y="248.0" width="240.0" height="104.0" fill="#E8F1FA" stroke="#4E79A7" stroke-width="2" rx="8"/>
+  <text x="145.0" y="295.6" font-size="23" fill="#333333" text-anchor="middle" font-weight="bold">Frozen candidates</text>
+  <text x="145.0" y="320.6" font-size="20" fill="#888888" text-anchor="middle">states and task outputs</text>
+  <rect x="300.0" y="352.0" width="220.0" height="96.0" fill="#FFF3D9" stroke="#D08C00" stroke-width="2" rx="8"/>
+  <text x="410.0" y="395.6" font-size="23" fill="#333333" text-anchor="middle" font-weight="bold">Shared state</text>
+  <text x="410.0" y="420.6" font-size="20" fill="#888888" text-anchor="middle">mean or medoid</text>
+  <rect x="540.0" y="352.0" width="220.0" height="96.0" fill="#FFF3D9" stroke="#D08C00" stroke-width="2" rx="8"/>
+  <text x="650.0" y="395.6" font-size="23" fill="#333333" text-anchor="middle" font-weight="bold">Complete defect</text>
+  <text x="650.0" y="420.6" font-size="20" fill="#888888" text-anchor="middle">all equation constraints</text>
+  <rect x="775.0" y="352.0" width="250.0" height="96.0" fill="#FFF3D9" stroke="#D08C00" stroke-width="2" rx="8"/>
+  <text x="900.0" y="395.6" font-size="23" fill="#333333" text-anchor="middle" font-weight="bold">One linearized solve</text>
+  <text x="900.0" y="420.6" font-size="20" fill="#888888" text-anchor="middle">one solve per input</text>
+  <rect x="1045.0" y="350.0" width="250.0" height="100.0" fill="#E8F5EE" stroke="#2E8B57" stroke-width="2" rx="8"/>
+  <text x="1170.0" y="395.6" font-size="23" fill="#333333" text-anchor="middle" font-weight="bold">Task estimate</text>
+  <text x="1170.0" y="420.6" font-size="20" fill="#888888" text-anchor="middle">task-space estimate q</text>
+  <rect x="995.0" y="118.0" width="270.0" height="104.0" fill="#F3ECFA" stroke="#7A5195" stroke-width="2" rx="8"/>
+  <text x="1130.0" y="165.6" font-size="23" fill="#333333" text-anchor="middle" font-weight="bold">Rank or select</text>
+  <text x="1130.0" y="190.6" font-size="20" fill="#888888" text-anchor="middle">common metric scores</text>
+  <text x="700.0" y="565.0" font-size="22" fill="#333333" text-anchor="middle">The numerical reference is withheld until evaluation; candidates are never retrained.</text>
+</svg>

@@ -1,0 +1,43 @@
+schema: reaction-diffusion-contract-audit-v1
+run:
+  name: r060_reaction_diffusion_numerical_contracts
+  data_scope: dev_only_manufactured
+  confirmatory_eligible: false
+  reason: numerical_contract_before_fresh_protocol_freeze
+problem:
+  physical_length: 1.0
+  reaction_linear: 1.25
+  reaction_cubic: 0.75
+  solution_amplitude: 0.5
+  coefficient_amplitude: 0.2
+audit:
+  refinement_interior_points: [15, 31, 63, 127]
+  planned_interior_points: [32, 64, 128]
+  algebra_interior_points: 15
+  random_seed: 60260731
+  finite_difference_step: 1.0e-5
+  correction_noise_scale: 0.05
+  boundary_corruption_amplitude: 0.1
+solver:
+  nonlinear_relative_tolerance: 1.0e-11
+  nonlinear_absolute_tolerance: 1.0e-13
+  maximum_newton_iterations: 30
+  linear_relative_tolerance: 1.0e-12
+  maximum_linear_iterations: 1500
+thresholds:
+  minimum_manufactured_residual_order: 1.8
+  minimum_truth_solution_order: 1.8
+  maximum_jvp_relative_error: 1.0e-9
+  maximum_transpose_relative_error: 1.0e-12
+  maximum_weighted_adjoint_relative_error: 1.0e-12
+  maximum_sparse_action_relative_error: 1.0e-13
+  maximum_correction_relative_residual: 1.0e-9
+  maximum_truth_relative_residual: 2.0e-11
+  maximum_transfer_relative_error: 2.0e-3
+  maximum_transfer_roundtrip_relative_error: 2.0e-3
+  maximum_transfer_metric_relative_error: 2.0e-3
+  maximum_transfer_linearity_relative_error: 1.0e-12
+  maximum_interior_only_negative_control_norm: 1.0e-12
+  minimum_complete_negative_control_norm: 5.0e-2
+execution:
+  thread_limit: 1

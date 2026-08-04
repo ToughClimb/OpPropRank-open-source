@@ -1,0 +1,48 @@
+input:
+  # Set this to an NPZ prediction bundle when R010 artifacts arrive.
+  bundle_path: null
+  # Truth, when present, is read only after records/fingerprint are frozen.
+  allow_truth_for_final_evaluation: true
+  # R010 stores normalized coordinates; these frozen values restore physics.
+  runtime_contract:
+    physical_length: 6.283185307179586
+    physical_time_start: 0.0
+    physical_time_final: 0.2
+  # Optional deterministic prefix for a labeled integration smoke.
+  maximum_smoke_samples: null
+
+synthetic:
+  enabled: true
+  seed: 31
+  num_samples: 2
+  num_candidates: 4
+  num_points: 16
+  physical_length: 6.283185307179586
+  physical_final_time: 0.12
+  num_time_steps: 4
+  truth_max_internal_step: 0.004
+  candidate_perturbation_scale: 0.012
+
+residual:
+  include_initial_condition: true
+  # dx*||r_IC||^2 + dx*sum_n(dt_n*||r_PDE,n||^2)
+  product_norm: dx_l2_ic_plus_dt_dx_l2_pde
+
+evaluation:
+  # Conservative smoke value in terminal dx-L2-squared loss units. Formal
+  # runs must replace this with their preregistered truth-solver audit bound.
+  truth_solver_loss_error_bound: 1.0e-10
+  # Selector-score ties are independent from truth-loss indistinguishability.
+  selector_score_tie_tolerance: 1.0e-12
+  # Frozen median-regret stabilizer; changing it is a metric-contract change.
+  normalized_regret_epsilon: 1.0e-12
+
+selector:
+  methods:
+    - full_residual
+    - csp_full
+    - csp_proj
+    - csr_p
+  reference_policy: candidate_mean
+  relative_tolerance: 1.0e-10
+  maximum_iterations: 100

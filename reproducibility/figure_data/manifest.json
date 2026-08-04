@@ -1,0 +1,136 @@
+{
+  "archives": [
+    {
+      "bytes": 3263,
+      "path": "figure_data/headline_metrics.csv",
+      "sha256": "965751b3927b986a0c279f3e392740dcd1a68464490387d699188cc4eeafffe5"
+    },
+    {
+      "bytes": 62707,
+      "path": "figure_data/r081_pair_alignment_bins.csv",
+      "sha256": "43c4f64b3605690c1fe824b1aec43994c9c06c238b98fd4961ab497b7bc5c87f"
+    },
+    {
+      "bytes": 3841,
+      "path": "figure_data/R081_CELL_RESULTS.csv",
+      "sha256": "cf80721a0e109b1206514c8a04de647f07a08d1901d9857f1d4fb611c4d6ca75"
+    },
+    {
+      "bytes": 28987,
+      "path": "figure_data/R093_C1_CELL_RESULTS.csv",
+      "sha256": "7d0a404401b75444bcea8a454655664fae3d0d49f4c3bbd05220d3fa25b4504c"
+    },
+    {
+      "bytes": 2396,
+      "path": "figure_data/R095_CELL_RESULTS.csv",
+      "sha256": "ea72fac8a33e1d22eac26d50a663182bc55dfd5d784b8f3f5d55b9cde3135109"
+    },
+    {
+      "bytes": 2506,
+      "path": "figure_data/R081_COST_AUDIT_SUMMARY.csv",
+      "sha256": "916d8f4aba23d9ce75abcd806131b72efdc3f9f4578930c47386c27c3533cba5"
+    },
+    {
+      "bytes": 4714,
+      "path": "figure_data/R084_SELECTOR_BUDGET_RESULTS.csv",
+      "sha256": "afb4ca8179b8093f8c0d571ad3d26ba2710a58c85d057ceb86ecee760405b1d7"
+    },
+    {
+      "bytes": 4102,
+      "path": "figure_data/R093_C2_PRIMARY_BUDGET_RESULTS.csv",
+      "sha256": "6dd4fd324cba92da3f5a8dc2cf9d515ba8a57d3f9d4ce8d808b4e63361be5de1"
+    },
+    {
+      "bytes": 1895,
+      "path": "figure_data/EXACT_CERTIFICATE_POPULATIONS.csv",
+      "sha256": "f600e6920def905156b7a1193cb743d7cbf3d0a1c72d80148e3e0fb90d2c851b"
+    }
+  ],
+  "checks": {
+    "alignment": {
+      "correct": {
+        "Propagated physics": 49122,
+        "Raw residual": 33457
+      },
+      "excluded_truth_ties": 4437,
+      "included_non_ties": 49323,
+      "n_bins": 48,
+      "n_cells": 8,
+      "total": {
+        "Propagated physics": 49323,
+        "Raw residual": 49323
+      },
+      "transform": "signed within-cell empirical percentile of absolute gap magnitude"
+    },
+    "headline_rows": 16
+  },
+  "operation": "deterministic recount and visualization binning; no experiment or resampling",
+  "schema": 2,
+  "sources": [
+    {
+      "bytes": 44980,
+      "sha256": "4f760c7b4f4155f9b7c26141c0947427e21613aeb3c1cc1ac2467191be718063",
+      "source_path": "${OPPROPRANK_RUN_ARTIFACTS}/fresh_validation/r081_truth_reveal_20260731T211554Z_3e62d0497f2b/selector_pairwise_metrics.csv"
+    },
+    {
+      "bytes": 50524,
+      "sha256": "b6e7d96b32949caf3e282c3ffc36b9080e1d62ec3acfc2020eb27d2187f25737",
+      "source_path": "${OPPROPRANK_RUN_ARTIFACTS}/fresh_validation/r081_truth_reveal_20260731T211554Z_3e62d0497f2b/selector_top1_metrics.csv"
+    },
+    {
+      "bytes": 9652,
+      "sha256": "a7c736312a667503df88ee87855bfe91f01d2ca3d97ee4e84e6d7182487a07eb",
+      "source_path": "${OPPROPRANK_RUN_ARTIFACTS}/r093/r093_reveal_20260802T054348Z_final/c1_bootstrap.csv"
+    },
+    {
+      "bytes": 28987,
+      "sha256": "7d0a404401b75444bcea8a454655664fae3d0d49f4c3bbd05220d3fa25b4504c",
+      "source_path": "${OPPROPRANK_COMPACT_EVIDENCE}/R093_C1_CELL_RESULTS.csv"
+    },
+    {
+      "bytes": 24305,
+      "sha256": "a3226001d2442cbb98fdfcc60a8f947676faf933ae9392d59d501fefac8b5ac5",
+      "source_path": "${OPPROPRANK_RUN_ARTIFACTS}/r092/r095_reveal_20260802T071050Z/result.json"
+    },
+    {
+      "bytes": 51189,
+      "sha256": "f45bdcb7b92ece23c9bebabd714389ac5d6cd60a6732b41588f180a5158ec364",
+      "source_path": "${OPPROPRANK_RUN_ARTIFACTS}/r097_pdebench_external/confirmatory_0901_0999/confirmatory_20260804a/confirmatory_reveal.json"
+    },
+    {
+      "bytes": 35401452,
+      "sha256": "c084f912152bdd9989dee764c8761bafc06ab61e39427701a247500e1445d981",
+      "source_path": "${OPPROPRANK_R081_PAIRWISE}"
+    },
+    {
+      "bytes": 3841,
+      "sha256": "cf80721a0e109b1206514c8a04de647f07a08d1901d9857f1d4fb611c4d6ca75",
+      "source_path": "${OPPROPRANK_COMPACT_EVIDENCE}/R081_CELL_RESULTS.csv"
+    },
+    {
+      "bytes": 2396,
+      "sha256": "ea72fac8a33e1d22eac26d50a663182bc55dfd5d784b8f3f5d55b9cde3135109",
+      "source_path": "${OPPROPRANK_COMPACT_EVIDENCE}/R095_CELL_RESULTS.csv"
+    },
+    {
+      "bytes": 2506,
+      "sha256": "916d8f4aba23d9ce75abcd806131b72efdc3f9f4578930c47386c27c3533cba5",
+      "source_path": "${OPPROPRANK_COMPACT_EVIDENCE}/R081_COST_AUDIT_SUMMARY.csv"
+    },
+    {
+      "bytes": 4714,
+      "sha256": "afb4ca8179b8093f8c0d571ad3d26ba2710a58c85d057ceb86ecee760405b1d7",
+      "source_path": "${OPPROPRANK_COMPACT_EVIDENCE}/R084_SELECTOR_BUDGET_RESULTS.csv"
+    },
+    {
+      "bytes": 4102,
+      "sha256": "6dd4fd324cba92da3f5a8dc2cf9d515ba8a57d3f9d4ce8d808b4e63361be5de1",
+      "source_path": "${OPPROPRANK_COMPACT_EVIDENCE}/R093_C2_PRIMARY_BUDGET_RESULTS.csv"
+    },
+    {
+      "bytes": 1895,
+      "sha256": "f600e6920def905156b7a1193cb743d7cbf3d0a1c72d80148e3e0fb90d2c851b",
+      "source_path": "${OPPROPRANK_COMPACT_EVIDENCE}/EXACT_CERTIFICATE_POPULATIONS.csv"
+    }
+  ]
+}

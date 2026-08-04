@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="505" viewBox="0 0 1000 505">
+<rect x="0.00" y="0.00" width="1000.00" height="505.00" rx="0.00" fill="#FFFFFF" stroke="none" stroke-width="1" opacity="1"/>
+<text x="24.00" y="38.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="23" font-weight="bold" fill="#222222">(a)</text>
+<text x="71.00" y="38.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="20" font-weight="bold" fill="#222222">Small-panel audit</text>
+<text x="71.00" y="62.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="normal" fill="#777777">64 routes; B=24 primary</text>
+<line x1="82.00" y1="330.00" x2="465.00" y2="330.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="72.00" y="336.00" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">0.0</text>
+<line x1="82.00" y1="247.33" x2="465.00" y2="247.33" stroke="#E6E6E6" stroke-width="1"/>
+<text x="72.00" y="253.33" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">0.1</text>
+<line x1="82.00" y1="164.67" x2="465.00" y2="164.67" stroke="#E6E6E6" stroke-width="1"/>
+<text x="72.00" y="170.67" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">0.2</text>
+<line x1="82.00" y1="82.00" x2="465.00" y2="82.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="72.00" y="88.00" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">0.3</text>
+<text x="82.00" y="355.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">3</text>
+<text x="209.67" y="355.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">6</text>
+<text x="337.33" y="355.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">12</text>
+<text x="465.00" y="355.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">24</text>
+<line x1="82.00" y1="82.00" x2="82.00" y2="330.00" stroke="#222222" stroke-width="1.3"/>
+<line x1="82.00" y1="330.00" x2="465.00" y2="330.00" stroke="#222222" stroke-width="1.3"/>
+<text x="33.00" y="206.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222" transform="rotate(-90 33 206)">Mean normalized regret</text>
+<text x="273.50" y="383.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">Unlabeled audit inputs B</text>
+<polyline points="82.00,225.14 209.67,219.61 337.33,290.26 465.00,301.02" fill="none" stroke="#0072B2" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="82.00" cy="225.14" r="5.20" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="209.67" cy="219.61" r="5.20" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="337.33" cy="290.26" r="5.20" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="465.00" cy="301.02" r="5.20" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="102.00" y1="411.00" x2="134.00" y2="411.00" stroke="#0072B2" stroke-width="2.7"/>
+<text x="145.00" y="417.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="normal" fill="#222222">Propagated</text>
+<polyline points="82.00,110.09 209.67,122.86 337.33,152.46 465.00,175.75" fill="none" stroke="#D55E00" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="82.00" cy="110.09" r="5.20" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="209.67" cy="122.86" r="5.20" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="337.33" cy="152.46" r="5.20" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="465.00" cy="175.75" r="5.20" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="102.00" y1="439.00" x2="134.00" y2="439.00" stroke="#D55E00" stroke-width="2.7"/>
+<text x="145.00" y="445.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="normal" fill="#222222">Raw residual</text>
+<polyline points="82.00,223.17 209.67,221.62 337.33,290.26 465.00,301.02" fill="none" stroke="#7A5195" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4"/>
+<circle cx="82.00" cy="223.17" r="5.20" fill="#7A5195" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="209.67" cy="221.62" r="5.20" fill="#7A5195" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="337.33" cy="290.26" r="5.20" fill="#7A5195" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="465.00" cy="301.02" r="5.20" fill="#7A5195" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="102.00" y1="467.00" x2="134.00" y2="467.00" stroke="#7A5195" stroke-width="2.7" stroke-dasharray="5,4"/>
+<text x="145.00" y="473.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="normal" fill="#222222">Candidate-specific</text>
+<text x="520.00" y="38.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="23" font-weight="bold" fill="#222222">(b)</text>
+<text x="567.00" y="38.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="20" font-weight="bold" fill="#222222">Fresh-library audit</text>
+<text x="567.00" y="62.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="normal" fill="#777777">128 routes; B=144</text>
+<line x1="610.00" y1="330.00" x2="960.00" y2="330.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="600.00" y="336.00" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">0</text>
+<line x1="610.00" y1="268.00" x2="960.00" y2="268.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="600.00" y="274.00" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">25</text>
+<line x1="610.00" y1="206.00" x2="960.00" y2="206.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="600.00" y="212.00" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">50</text>
+<line x1="610.00" y1="144.00" x2="960.00" y2="144.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="600.00" y="150.00" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">75</text>
+<line x1="610.00" y1="82.00" x2="960.00" y2="82.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="600.00" y="88.00" text-anchor="end" font-family="DejaVu Serif,Times New Roman,serif" font-size="16" font-weight="normal" fill="#222222">100</text>
+<line x1="610.00" y1="82.00" x2="610.00" y2="330.00" stroke="#222222" stroke-width="1.3"/>
+<line x1="610.00" y1="330.00" x2="960.00" y2="330.00" stroke="#222222" stroke-width="1.3"/>
+<text x="560.00" y="206.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222" transform="rotate(-90 560 206)">Successful routes (%)</text>
+<line x1="675.00" y1="217.62" x2="675.00" y2="105.25" stroke="#777777" stroke-width="2.2"/>
+<circle cx="675.00" cy="217.62" r="6.20" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="675.00" cy="105.25" r="6.20" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="675.00" y="358.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">Exact</text>
+<text x="675.00" y="125.25" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#0072B2">116/128</text>
+<text x="687.00" y="222.62" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#D55E00">58/128</text>
+<line x1="785.00" y1="207.94" x2="785.00" y2="93.62" stroke="#777777" stroke-width="2.2"/>
+<circle cx="785.00" cy="207.94" r="6.20" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="785.00" cy="93.62" r="6.20" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="785.00" y="358.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">Tolerant</text>
+<text x="785.00" y="113.62" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#0072B2">122/128</text>
+<text x="797.00" y="212.94" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#D55E00">63/128</text>
+<line x1="895.00" y1="159.50" x2="895.00" y2="82.00" stroke="#777777" stroke-width="2.2"/>
+<circle cx="895.00" cy="159.50" r="6.20" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="895.00" cy="82.00" r="6.20" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="895.00" y="358.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="17" font-weight="normal" fill="#222222">Top-2</text>
+<text x="895.00" y="102.00" text-anchor="middle" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#0072B2">128/128</text>
+<text x="907.00" y="164.50" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="bold" fill="#D55E00">88/128</text>
+<circle cx="662.00" cy="413.00" r="5.50" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="677.00" y="419.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="normal" fill="#222222">Propagated</text>
+<circle cx="815.00" cy="413.00" r="5.50" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="830.00" y="419.00" text-anchor="start" font-family="DejaVu Serif,Times New Roman,serif" font-size="15.5" font-weight="normal" fill="#222222">Raw residual</text>
+</svg>

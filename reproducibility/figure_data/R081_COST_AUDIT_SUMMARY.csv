@@ -1,0 +1,13 @@
+pde,method,candidate_count,n_observations,wall_seconds_median,wall_seconds_p90,wall_seconds_p95,wall_seconds_min,wall_seconds_max,execution_mode,gpu_used
+burgers,candidate_specific_diagnostic,2,60,1.5182071730087046,4.609911086573265,4.667419473765767,0.9356921869912185,4.7344645879929885,20-process audit; one solver thread per worker,False
+burgers,candidate_specific_diagnostic,4,60,3.0018610944971442,8.97881679390557,9.204159503566917,1.9343588459887542,9.380133758008014,20-process audit; one solver thread per worker,False
+burgers,candidate_specific_diagnostic,8,60,6.060154147009598,13.639299342961749,18.745810974633788,3.891160649014637,19.080517472000793,20-process audit; one solver thread per worker,False
+burgers,shared_physics_diagnostic,2,60,0.7504024420049973,2.308584189711837,2.3236097220302327,0.43822208303026855,2.343166156031657,20-process audit; one solver thread per worker,False
+burgers,shared_physics_diagnostic,4,60,0.7394604450382758,2.3551338738179766,2.388856528530596,0.45855466404464096,2.433401078975294,20-process audit; one solver thread per worker,False
+burgers,shared_physics_diagnostic,8,60,0.7528403784963302,2.29985289631295,2.329039612109773,0.4627462500357069,2.3679863949655555,20-process audit; one solver thread per worker,False
+reaction_diffusion,candidate_specific_diagnostic,2,60,0.11192679349915124,0.11725609278073534,0.1187004164647078,0.08875012496719137,0.12239315995248035,20-process audit; one solver thread per worker,False
+reaction_diffusion,candidate_specific_diagnostic,4,60,0.22259859752375633,0.2303008273942396,0.23495251870481298,0.17154408199712634,0.24309992999769747,20-process audit; one solver thread per worker,False
+reaction_diffusion,candidate_specific_diagnostic,8,60,0.44615222749416716,0.46164873798843475,0.4628930319071515,0.3483163029886782,0.4659262039931491,20-process audit; one solver thread per worker,False
+reaction_diffusion,shared_physics_diagnostic,2,60,0.0551293395110406,0.060561562416842206,0.061247281194664535,0.047201907029375434,0.06839450099505484,20-process audit; one solver thread per worker,False
+reaction_diffusion,shared_physics_diagnostic,4,60,0.055290404008701444,0.06070425999350846,0.062351029584533535,0.04148240201175213,0.06344654195709154,20-process audit; one solver thread per worker,False
+reaction_diffusion,shared_physics_diagnostic,8,60,0.05478193250019103,0.060317823401419446,0.06280346519197337,0.042882424022536725,0.06490265799220651,20-process audit; one solver thread per worker,False

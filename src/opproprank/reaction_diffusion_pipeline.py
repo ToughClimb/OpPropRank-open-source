@@ -605,8 +605,6 @@ def _write_source_manifest(
         "src/opproprank/reaction_diffusion.py",
         "src/opproprank/reaction_diffusion_pipeline.py",
         "tests/test_reaction_diffusion.py",
-        "refine-logs/EXPERIMENT_PLAN.md",
-        "refine-logs/EXPERIMENT_TRACKER.md",
     )
     try:
         config_label = str(

@@ -1,0 +1,38 @@
+{
+  "schema": "opproprank-public-evidence-archive-v1",
+  "release_tag": "data-v1.0.0",
+  "repository": "https://github.com/ToughClimb/OpPropRank-open-source",
+  "base": {
+    "source_snapshot_through": "2026-08-02T15:12:03+08:00",
+    "file_count": 3795,
+    "logical_path_bytes": 89688547268,
+    "allocated_bytes": 56141244928,
+    "hardlink_paths": 216,
+    "checksum_manifest": "REMOTE_TREE_SHA256SUMS.txt",
+    "checksum_manifest_sha256": "f512e1b75f086fdb5d33555f0338035b96302fba9d1436b31c015197d41b796a",
+    "release_archive": {
+      "format": "tar.zst split into lexical-order parts",
+      "part_count": 26,
+      "part_size_bytes_except_final": 1992294400,
+      "final_part_size_bytes": 1560452943,
+      "compressed_bytes": 51367812943
+    }
+  },
+  "overlay": {
+    "file_count": 428,
+    "logical_bytes": 577699590,
+    "new_files": 428,
+    "changed_base_files": 0,
+    "manifest": "LOCAL_OVERLAY_MANIFEST.csv",
+    "checksum_manifest": "LOCAL_OVERLAY_SHA256SUMS.txt",
+    "release_asset": "opproprank-postarchive-overlay-v1.0.0.tar.gz",
+    "compressed_bytes": 437563417,
+    "asset_sha256": "5f491fd2aab07b2ab59e93032bcabd06ae56574e200862df45693fdf2b33177e"
+  },
+  "combined_unique_file_count": 4223,
+  "combined_primary_asset_bytes": 51805376360,
+  "excluded_operator_metadata": [
+    "REMOTE_ARCHIVE.json"
+  ],
+  "integrity": "Base and overlay file contents are independently SHA-256 traced; release assets have a separate checksum manifest."
+}

@@ -75,17 +75,19 @@ end-to-end experiment replay.
 - `configs/`: public smoke and PDEBench configuration templates.
 - `tests/`: deterministic tests that do not require the private run archive.
 - `reproducibility/`: processed figure data and deterministic renderers.
-- `third_party_licenses/`: notices for adapted third-party components.
+- `third_party_licenses/`: notices for adapted code and redistributed data/model
+  assets.
 
 ## Data and model assets
 
 Large training sets, frozen candidate checkpoints, and raw truth-reveal
-artifacts are intentionally not stored in Git. The public PDEBench runner checks
-the upstream source revision and every checkpoint SHA-256 before loading. The
-full internal experiment archive will be released separately with stable
-checksums; until that archive is published, this repository supports code-level
-reproduction and exact regeneration of the reported figures, but not a fresh
-end-to-end rerun of every large experiment.
+artifacts are intentionally not stored in Git.  The complete evidence archive,
+including frozen model libraries, numerical references, raw decision records,
+and the public PDEBench assets used in the study, is published as the
+[`data-v1.0.0` GitHub release](https://github.com/ToughClimb/OpPropRank-open-source/releases/tag/data-v1.0.0).
+Every archive part and archived file is covered by a SHA-256 manifest.  See
+[`DATA_RELEASE.md`](DATA_RELEASE.md) for download, reconstruction, and integrity
+verification instructions.
 
 ## License
 

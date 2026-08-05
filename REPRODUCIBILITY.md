@@ -45,17 +45,15 @@ rejects a truth path.
 ## 4. Full experiment replay
 
 The Burgers, reaction--diffusion, and sine--Gordon studies depend on frozen model
-libraries and raw run artifacts that are too large for Git. Their public archive
-must include a file manifest, SHA-256 hashes, and the exact directory contract.
-After downloading it, set:
+libraries and raw run artifacts that are too large for Git.  The complete
+archive is published in the
+[`data-v1.0.0` release](https://github.com/ToughClimb/OpPropRank-open-source/releases/tag/data-v1.0.0)
+as sub-2-GiB parts, together with release-asset and per-file SHA-256 manifests.
+Reconstruct and verify it as described in `DATA_RELEASE.md`, then set:
 
 ```bash
-export OPPROPRANK_ARTIFACT_ROOT=/path/to/opproprank-artifacts
+export OPPROPRANK_ARTIFACT_ROOT=/path/to/opproprank-artifacts/tree
 ```
-
-The archive URL or DOI is deliberately not guessed in this repository. It must
-be inserted only after the public deposit exists and its checksums have been
-verified.
 
 ## Reference environment
 

@@ -42,7 +42,33 @@ configuration. The runner verifies source and checkpoint hashes before
 inference. Pretruth and reveal remain separate commands; the pretruth command
 rejects a truth path.
 
-## 4. Full experiment replay
+## 4. R102 operator-aligned certificate
+
+The R102 exact-real theorem, deterministic numerical components, frozen
+protocol, and audit evidence are included directly in this repository:
+
+- theorem: `theory/r102_rd_selective_certificate.tex`;
+- implementation and test: `src/opproprank/rd_selective_certificate.py` and
+  `tests/test_rd_selective_certificate.py`;
+- frozen protocol: `configs/r102_rd_selective_certificate.json`;
+- hash-bound evidence: `reproducibility/r102_evidence/20260806T073000Z_e5b1541/`;
+- compact figure inputs: `reproducibility/figure_data/R102_*.csv`.
+
+Run the deterministic certificate tests with:
+
+```bash
+PYTHONPATH=src:. pytest tests/test_rd_selective_certificate.py -q
+```
+
+The evidence snapshot contains the pre-reference arrays and all derived
+pre-reference/reveal tables.  The frozen protocol deliberately retains the
+original source paths and hashes; a full replay requires reconstructing the
+`data-v1.0.0` archive and mapping those paths to its R081 candidate assets.  The
+reported numerical status is `REAL_ARITHMETIC_THEOREM_FLOAT_AUDIT`: the theorem
+is exact in real arithmetic, while the execution uses solve-defect inflation
+and a heuristic roundoff guard rather than outward-rounded linear algebra.
+
+## 5. Full experiment replay
 
 The Burgers, reaction--diffusion, and sine--Gordon studies depend on frozen model
 libraries and raw run artifacts that are too large for Git.  The complete

@@ -1,0 +1,7 @@
+manifest_index,input_id,input_stratum,newton_iterations,total_linear_iterations,residual_norm,relative_nonlinear_residual
+0,fresh_ood_frequency-00000-d64483607ee3,fresh_ood_frequency,2,16,6.268500984652583e-14,5.3717435875258603e-14
+1,fresh_ood_frequency-00001-2e4945b9cc90,fresh_ood_frequency,2,18,1.1302380296618036e-13,6.056496257599236e-14
+80,fresh_ood_parameter-00000-3e3b3b0dab9c,fresh_ood_parameter,2,18,4.657039691477622e-13,2.0503946476932e-13
+81,fresh_ood_parameter-00001-28f57411bc00,fresh_ood_parameter,2,16,2.2551140573471345e-12,1.4999017897254815e-12
+160,fresh_ood_combined-00000-fb6c25f41924,fresh_ood_combined,2,18,2.104415166837649e-12,1.6778910463510145e-12
+161,fresh_ood_combined-00001-fd92cbf49a3b,fresh_ood_combined,2,16,1.9312347265591457e-12,9.705264411892498e-13

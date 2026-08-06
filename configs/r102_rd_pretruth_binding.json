@@ -1,0 +1,27 @@
+{
+  "schema": "r102-rd-certificate-pretruth-binding-v1",
+  "status": "AUTHORIZED_FOR_RETROSPECTIVE_REVEAL",
+  "protocol_path": "configs/r102_rd_selective_certificate.json",
+  "protocol_sha256": "f701f81e39fc81837e7484659e9d558346cfc7ce89092fc02786c1ce9f5cb9a7",
+  "pretruth_directory": "/home/misaka/OpPropRank-run-artifacts/r102_rd_certificate/pretruth_20260806T070017Z_043f68f",
+  "pretruth_manifest_sha256": "9d4d9ad3783af5a2f01378d1a3109308d0b5f447e9394bf03c9b077fe1bfcbc6",
+  "pretruth_aggregate_sha256": "8461641e25a35e1238d9e5a9de85dbd2f3ece9b774914d4b27896ffed7956f5d",
+  "source_git_commit": "043f68ffec0724dbb1163f853402336eadcda2d1",
+  "truth_accessed": false,
+  "case_count": 24,
+  "pair_count": 672,
+  "certified_pair_count": 672,
+  "strict_top1_certified_count": 24,
+  "tolerant_top1_certified_count": 24,
+  "authorization_scope": [
+    "solve the same-grid discrete operator zero for retrospective validation",
+    "read the already archived projected fine-oracle truth",
+    "validate containment and certified decisions without changing bounds"
+  ],
+  "prohibitions": [
+    "no case filtering",
+    "no certificate threshold change",
+    "no proxy or candidate change",
+    "no confirmatory relabeling"
+  ]
+}

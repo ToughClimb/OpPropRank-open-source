@@ -9,7 +9,9 @@ The accompanying study evaluates per-input routing and audit-once model
 selection across Burgers, reaction--diffusion, sine--Gordon, and public PDEBench
 model libraries. This repository contains the numerical implementation,
 deterministic tests, portable smoke examples, and the processed data used by the
-paper figures.
+paper figures.  It also includes the exact-real operator-aligned
+reaction--diffusion certificate, its retrospective float64 audit, and the
+hash-bound pre-reference and reveal evidence.
 
 ## Install
 
@@ -75,6 +77,8 @@ end-to-end experiment replay.
 - `configs/`: public smoke and PDEBench configuration templates.
 - `tests/`: deterministic tests that do not require the private run archive.
 - `reproducibility/`: processed figure data and deterministic renderers.
+- `reproducibility/r102_evidence/`: frozen R102 pre-reference and retrospective
+  certificate evidence, including manifests and source arrays.
 - `third_party_licenses/`: notices for adapted code and redistributed data/model
   assets.
 
@@ -87,7 +91,9 @@ and the public PDEBench assets used in the study, is published as the
 [`data-v1.0.0` GitHub release](https://github.com/ToughClimb/OpPropRank-open-source/releases/tag/data-v1.0.0).
 Every archive part and archived file is covered by a SHA-256 manifest.  See
 [`DATA_RELEASE.md`](DATA_RELEASE.md) for download, reconstruction, and integrity
-verification instructions.
+verification instructions.  The later, compact R102 certificate archive is
+tracked directly under `reproducibility/r102_evidence/`; it reuses the frozen
+candidate libraries from `data-v1.0.0` and contains no new trained model.
 
 ## License
 

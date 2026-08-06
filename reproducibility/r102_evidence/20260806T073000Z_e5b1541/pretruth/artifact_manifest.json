@@ -1,0 +1,34 @@
+{
+  "aggregate_sha256": "8461641e25a35e1238d9e5a9de85dbd2f3ece9b774914d4b27896ffed7956f5d",
+  "files": [
+    {
+      "bytes": 11521,
+      "path": "case_certificates.csv",
+      "sha256": "b97e3c4bda4bd6f4116b28283545f5a27d6116600044e27e7a61dac3ac401513"
+    },
+    {
+      "bytes": 273507,
+      "path": "pair_certificates.csv",
+      "sha256": "1da556dbd2863cb02efa629d8b203637f16fea76e8c19f40fe50553de18481dd"
+    },
+    {
+      "bytes": 184601,
+      "path": "comparison_gram.csv",
+      "sha256": "d2fed9792bd5d8b733eeaa3138527da222bd484608a41fbd61f7d8ff5639d393"
+    },
+    {
+      "bytes": 4803468,
+      "path": "pretruth_arrays.npz",
+      "sha256": "08a7dd66e36c4f5eb01f5e6a3b2d80d2e71d2a96d27669ba8c5c4a128dc47e6b"
+    },
+    {
+      "bytes": 794,
+      "path": "pretruth_summary.json",
+      "sha256": "bcc4707de5f7f5b1f3c419f2a8600ef3bafb0abc2d70fcb2f458385e19ba2f33"
+    }
+  ],
+  "git_commit": "043f68ffec0724dbb1163f853402336eadcda2d1",
+  "protocol_sha256": "f701f81e39fc81837e7484659e9d558346cfc7ce89092fc02786c1ce9f5cb9a7",
+  "schema": "r102-rd-certificate-pretruth-manifest-v1",
+  "truth_accessed": false
+}

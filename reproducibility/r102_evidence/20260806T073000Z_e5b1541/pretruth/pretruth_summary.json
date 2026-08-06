@@ -1,0 +1,22 @@
+{
+  "case_count": 24,
+  "certified_pair_count": 672,
+  "created_at_utc": "2026-08-06T07:00:32.872901+00:00",
+  "elapsed_seconds": 4.193643330974737,
+  "git": {
+    "commit": "043f68ffec0724dbb1163f853402336eadcda2d1",
+    "dirty": false,
+    "porcelain": []
+  },
+  "matrix_contract_pass": true,
+  "numerical_status": "REAL_ARITHMETIC_THEOREM_FLOAT_AUDIT",
+  "pair_count": 672,
+  "pair_coverage": 1.0,
+  "protocol_path": "/home/misaka/OpPropRank-r102-rd-certificate/configs/r102_rd_selective_certificate.json",
+  "protocol_sha256": "f701f81e39fc81837e7484659e9d558346cfc7ce89092fc02786c1ce9f5cb9a7",
+  "schema": "r102-rd-certificate-pretruth-v1",
+  "status": "PRETRUTH_CERTIFICATES_FROZEN",
+  "strict_top1_certified_count": 24,
+  "tolerant_top1_certified_count": 24,
+  "truth_accessed": false
+}

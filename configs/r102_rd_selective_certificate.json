@@ -1,0 +1,126 @@
+{
+  "schema": "r102-rd-selective-certificate-protocol-v1",
+  "status": "POSTREVEAL_MECHANISM_PROTOCOL_FROZEN",
+  "evidence_class": "retrospective_operational_certificate_audit",
+  "scope": "reaction_diffusion_only",
+  "numerical_status": "REAL_ARITHMETIC_THEOREM_FLOAT_AUDIT",
+  "source_population": "R081 prospective frozen inputs and candidate libraries",
+  "selection_rule": {
+    "description": "first two manifest-ordered inputs in each frozen OOD stratum",
+    "inputs_per_stratum": 2,
+    "strata": [
+      "fresh_ood_frequency",
+      "fresh_ood_parameter",
+      "fresh_ood_combined"
+    ],
+    "selected_manifest_indices": [0, 1, 80, 81, 160, 161],
+    "selected_input_ids": [
+      "fresh_ood_frequency-00000-d64483607ee3",
+      "fresh_ood_frequency-00001-2e4945b9cc90",
+      "fresh_ood_parameter-00000-3e3b3b0dab9c",
+      "fresh_ood_parameter-00001-28f57411bc00",
+      "fresh_ood_combined-00000-fb6c25f41924",
+      "fresh_ood_combined-00001-fd92cbf49a3b"
+    ],
+    "truth_used_for_selection": false
+  },
+  "cells": [
+    "reaction_diffusion:fno:e1",
+    "reaction_diffusion:fno:e2",
+    "reaction_diffusion:cno:e1",
+    "reaction_diffusion:cno:e2"
+  ],
+  "candidate_count_per_cell": 8,
+  "common_grid": {
+    "interior_points": 128,
+    "physical_length": 1.0,
+    "boundary_condition": "homogeneous_dirichlet",
+    "task": "identity_full_field_squared_l2",
+    "interior_inner_product": "h^2 times Euclidean dot product"
+  },
+  "certificate": {
+    "common_state": "arithmetic_mean_of_eight_candidates",
+    "proxy": "one_shared_linearized_correction",
+    "matrix": "K_h + lambda I + (3 gamma / 4) diag(s^2)",
+    "comparison_basis": "candidate_i_minus_candidate_0_for_i_1_to_7",
+    "pairwise_rule": "certify when absolute proxy gap exceeds the operator_aligned pair bound",
+    "top1_rule": "certify proxy argmin when every proxy advantage exceeds its pair bound",
+    "tolerant_top1_rule": "certify selected candidate within truth loss tolerance for every competitor",
+    "truth_loss_tolerance": 1.0e-6,
+    "linear_relative_tolerance": 1.0e-12,
+    "maximum_linear_iterations": 6000,
+    "preconditioner": "pyamg_ruge_stuben_v1",
+    "float_inflation_epsilon_factor": 128.0
+  },
+  "source_assets": {
+    "input_manifest": {
+      "path": "/home/misaka/OpPropRank-run-artifacts/fresh_validation/r081_pretruth_20260731T205039Z_73acc79e4ca6/input_manifest.json",
+      "sha256": "3d446111d8dbb1e44560eccdaca35b21fd8a99f3eb651baa03ac00e379337d5a"
+    },
+    "diagnostic_config": {
+      "path": "configs/fresh_validation_protocol.yaml",
+      "sha256": "85891627dd984f7a849e69586cf2a30db3ca57ec3f06fae11302c3f67d605fbe"
+    },
+    "prediction_root": "/home/misaka/OpPropRank-run-artifacts/r102_source_cache",
+    "predictions": {
+      "reaction_diffusion:fno:e1": {
+        "filename": "reaction_diffusion_fno_e1.npz",
+        "sha256": "a6e7df1c95fc4b0b8072225f36332be3ba41a159dba80bf3d49b5cdd5c0599da"
+      },
+      "reaction_diffusion:fno:e2": {
+        "filename": "reaction_diffusion_fno_e2.npz",
+        "sha256": "35ff7995ed50e1283723536a36c3ce011311c74dfe5167d47309d102b93afdcc"
+      },
+      "reaction_diffusion:cno:e1": {
+        "filename": "reaction_diffusion_cno_e1.npz",
+        "sha256": "bdcb28c21b02da436103d4c0dba9b3cc51f875cc846fd7f19e38b40f754fe72f"
+      },
+      "reaction_diffusion:cno:e2": {
+        "filename": "reaction_diffusion_cno_e2.npz",
+        "sha256": "f744bed1e8c34b48d6ec90ee608930d56ee44aa6e24af774d674f4912b734638"
+      }
+    },
+    "retrospective_truth": {
+      "filename": "truth_arrays.npz",
+      "sha256": "02ba07eb7e8876a7ac0913e3c16030e9f804e12faf3476cd74da1367ae6c9f5c",
+      "role": "post-freeze comparison with projected fine-oracle truth only"
+    }
+  },
+  "truth_boundary": {
+    "pretruth_outputs": [
+      "case_certificates.csv",
+      "pair_certificates.csv",
+      "comparison_gram.csv",
+      "pretruth_arrays.npz",
+      "pretruth_summary.json",
+      "artifact_manifest.json"
+    ],
+    "truth_is_forbidden_until_pretruth_manifest_exists": true,
+    "common_grid_discrete_truth_is_solved_only_in_reveal_phase": true,
+    "projected_fine_oracle_truth_is_never_used_to_construct_a_bound": true
+  },
+  "retrospective_common_grid_truth_solver": {
+    "nonlinear_relative_tolerance": 1.0e-11,
+    "nonlinear_absolute_tolerance": 1.0e-13,
+    "maximum_newton_iterations": 30,
+    "linear_relative_tolerance": 1.0e-12,
+    "maximum_linear_iterations": 6000,
+    "linear_preconditioner": "pyamg_ruge_stuben_v1",
+    "linear_postcheck_roundoff_factor": 64.0
+  },
+  "stopping_rules": {
+    "upgrade_to_outward_rounding_only_if_pair_coverage_positive": true,
+    "operational_success": "nonzero pair coverage and at least one certified top1 case",
+    "theory_only": "state containment holds but all decision certificates abstain",
+    "withdraw_operational_claim": "matrix contract or retrospective containment fails"
+  },
+  "prohibitions": [
+    "no_model_training",
+    "no_candidate_regeneration",
+    "no_new_benchmark",
+    "no_truth_based_case_filtering",
+    "no_confirmatory_label_for_this_postreveal_audit",
+    "no_strict_float_certificate_claim",
+    "no_claim_about_sine_gordon_or_pdebench_radius"
+  ]
+}

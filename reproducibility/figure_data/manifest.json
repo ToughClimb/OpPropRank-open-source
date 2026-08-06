@@ -44,6 +44,36 @@
       "bytes": 1895,
       "path": "figure_data/EXACT_CERTIFICATE_POPULATIONS.csv",
       "sha256": "f600e6920def905156b7a1193cb743d7cbf3d0a1c72d80148e3e0fb90d2c851b"
+    },
+    {
+      "bytes": 11521,
+      "path": "figure_data/R102_CASE_CERTIFICATES.csv",
+      "sha256": "b97e3c4bda4bd6f4116b28283545f5a27d6116600044e27e7a61dac3ac401513"
+    },
+    {
+      "bytes": 273507,
+      "path": "figure_data/R102_PAIR_CERTIFICATES.csv",
+      "sha256": "1da556dbd2863cb02efa629d8b203637f16fea76e8c19f40fe50553de18481dd"
+    },
+    {
+      "bytes": 19191,
+      "path": "figure_data/R102_CASE_VALIDATION.csv",
+      "sha256": "129808b2cb73bf06911f99305aeccb4d8c2a7d33ac00dcb30a512db63b2eb5cf"
+    },
+    {
+      "bytes": 348569,
+      "path": "figure_data/R102_PAIR_VALIDATION.csv",
+      "sha256": "bf8fc07f0459543e1f4a59fd4b8c3cc62ece7600569f5066b97ae894dc495e9d"
+    },
+    {
+      "bytes": 1564,
+      "path": "figure_data/R102_GROUP_SUMMARY.csv",
+      "sha256": "abb1e1ec255e5edb2c9e9a3d9b70bc11f75c0a272713e68f7d88aefc8d0d03d6"
+    },
+    {
+      "bytes": 795,
+      "path": "figure_data/R102_TRUTH_SOLVER.csv",
+      "sha256": "95cd1bc1804b55f0b91fbac0529bb7007a5d1d5180d00d630b48f169c8095904"
     }
   ],
   "checks": {

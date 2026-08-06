@@ -1,0 +1,38 @@
+{
+  "schema": "r102-rd-certificate-figure-manifest-v1",
+  "matplotlib_version": "3.11.1",
+  "numerical_status": "REAL_ARITHMETIC_THEOREM_FLOAT_AUDIT",
+  "shared_files": {
+    "figures/r102/plot_style.py": "e40ba804166fddcfa7e5fe5efe999d3cc75a1e0c2d172eeb4831080b875018d9",
+    "figures/r102/FIGURE_CAPTIONS.md": "880ef173ae535938130e9c538ac5e91f966833c4564f9a18dd39139d6f0704f5"
+  },
+  "figures": [
+    {
+      "output": "coverage.pdf",
+      "output_sha256": "e8a2381ba47a1780dc1f6c94deb1a175595fbfa12c4fe1c6e61a9ed485e51ec6",
+      "input": "../group_summary.csv",
+      "input_sha256": "abb1e1ec255e5edb2c9e9a3d9b70bc11f75c0a272713e68f7d88aefc8d0d03d6",
+      "script": "figures/r102/gen_coverage.py",
+      "script_sha256": "9621cbfd1847754bab2aceff9a464ca0e227c58b4b8eda0f03c8c4dc81d66dc6",
+      "command": "/home/misaka/OpPropRank/.venv/bin/python gen_coverage.py --input ../../artifacts/r102-rd-certificate/20260806T073000Z_e5b1541/reveal/group_summary.csv --output ../../artifacts/r102-rd-certificate/20260806T073000Z_e5b1541/reveal/figures/coverage.pdf"
+    },
+    {
+      "output": "pair_margin.pdf",
+      "output_sha256": "6a65559552aa77ac271c4eb6655e9bb88e83031f01d4b66896632f5a4ec33119",
+      "input": "../pair_validation.csv",
+      "input_sha256": "bf8fc07f0459543e1f4a59fd4b8c3cc62ece7600569f5066b97ae894dc495e9d",
+      "script": "figures/r102/gen_pair_margin.py",
+      "script_sha256": "947dfdcb21f5b0f899cd972e5149c79858e0a6244a2d4f4bdbc527d1c2f239c3",
+      "command": "/home/misaka/OpPropRank/.venv/bin/python gen_pair_margin.py --input ../../artifacts/r102-rd-certificate/20260806T073000Z_e5b1541/reveal/pair_validation.csv --output ../../artifacts/r102-rd-certificate/20260806T073000Z_e5b1541/reveal/figures/pair_margin.pdf"
+    },
+    {
+      "output": "state_containment.pdf",
+      "output_sha256": "f861aba6e0ff8ab565502b83aa81ba7a26d1c1db73f0531ff4e27b028fac0e65",
+      "input": "../case_validation.csv",
+      "input_sha256": "129808b2cb73bf06911f99305aeccb4d8c2a7d33ac00dcb30a512db63b2eb5cf",
+      "script": "figures/r102/gen_state_containment.py",
+      "script_sha256": "425867d72a6a7d0fd3c390ef63c1b3241b603a2c86543923026abe08e6734604",
+      "command": "/home/misaka/OpPropRank/.venv/bin/python gen_state_containment.py --input ../../artifacts/r102-rd-certificate/20260806T073000Z_e5b1541/reveal/case_validation.csv --output ../../artifacts/r102-rd-certificate/20260806T073000Z_e5b1541/reveal/figures/state_containment.pdf"
+    }
+  ]
+}

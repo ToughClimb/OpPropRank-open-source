@@ -1,0 +1,36 @@
+{
+  "aggregate_sha256": "0da5d87b08f281c0b227e4c1e7ab0a3475e624533c5232dbfa7cafc8e2e18f60",
+  "files": [
+    {
+      "bytes": 795,
+      "path": "truth_solver.csv",
+      "sha256": "95cd1bc1804b55f0b91fbac0529bb7007a5d1d5180d00d630b48f169c8095904"
+    },
+    {
+      "bytes": 19191,
+      "path": "case_validation.csv",
+      "sha256": "129808b2cb73bf06911f99305aeccb4d8c2a7d33ac00dcb30a512db63b2eb5cf"
+    },
+    {
+      "bytes": 348569,
+      "path": "pair_validation.csv",
+      "sha256": "bf8fc07f0459543e1f4a59fd4b8c3cc62ece7600569f5066b97ae894dc495e9d"
+    },
+    {
+      "bytes": 1564,
+      "path": "group_summary.csv",
+      "sha256": "abb1e1ec255e5edb2c9e9a3d9b70bc11f75c0a272713e68f7d88aefc8d0d03d6"
+    },
+    {
+      "bytes": 2139,
+      "path": "reveal_summary.json",
+      "sha256": "343e479a44d33d3f02d490bdc6c59dc9d1d5c639741af95976cea8adfca8c2a1"
+    }
+  ],
+  "git_commit": "e5b1541d894d96da1b66bd5a95d06288bd01f009",
+  "pretruth_binding_sha256": "779158fa5e611157fb2e98f7544fbb81aa5c6a6f308cb3ed27bbf17ac06e9829",
+  "pretruth_manifest_sha256": "9d4d9ad3783af5a2f01378d1a3109308d0b5f447e9394bf03c9b077fe1bfcbc6",
+  "protocol_sha256": "f701f81e39fc81837e7484659e9d558346cfc7ce89092fc02786c1ce9f5cb9a7",
+  "schema": "r102-rd-certificate-reveal-manifest-v2",
+  "truth_accessed": true
+}
